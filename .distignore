@@ -1,0 +1,16 @@
+# Left out of the plugin as published on WordPress.org (10up/action-wordpress-plugin-deploy, wp dist-archive).
+# composer.json stays in: WordPress.org asks plugins to keep it, even when Composer is only a development tool.
+/.git
+/.github
+/.wordpress-org
+/build
+/node_modules
+/scripts
+/vendor
+.distignore
+.editorconfig
+.gitattributes
+.gitignore
+composer.lock
+phpcs.xml.dist
+README.md

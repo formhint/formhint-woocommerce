@@ -1,0 +1,179 @@
+# Copyright (C) 2026 formhint
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-18T19:49:01+00:00\n"
+"Project-Id-Version: formhint 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/formhint\n"
+"X-Domain: formhint\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: formhint.php:3
+#: formhint.php:10
+#: includes/class-formhint-integration.php:20
+msgid "formhint"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: formhint.php:4
+msgid "https://github.com/formhint/formhint-woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: formhint.php:5
+msgid "Suggests streets, postcodes and towns as customers type their address at checkout and fills in the rest. Flags mistyped email addresses, phone numbers that can't exist and junk names. Works with the classic and the block checkout."
+msgstr ""
+
+#. Author URI of the plugin
+#: formhint.php:11
+msgid "https://formhint.com/"
+msgstr ""
+
+#: includes/class-formhint-integration.php:21
+msgid "Address suggestions and field checks for the checkout and for the address forms in My account."
+msgstr ""
+
+#: includes/class-formhint-integration.php:58
+msgid "API key"
+msgstr ""
+
+#. translators: 1: link to formhint's sign-up page, 2: this site's domain.
+#: includes/class-formhint-integration.php:63
+#, php-format
+msgid "Create a free account at %1$s, add a key for %2$s and paste it here. The key is public: it works only on the domains you add to it."
+msgstr ""
+
+#: includes/class-formhint-integration.php:70
+msgid "Where"
+msgstr ""
+
+#: includes/class-formhint-integration.php:72
+msgid "Checkout (the classic and the block checkout)"
+msgstr ""
+
+#: includes/class-formhint-integration.php:77
+msgid "My account → Addresses"
+msgstr ""
+
+#: includes/class-formhint-integration.php:81
+msgid "Address"
+msgstr ""
+
+#: includes/class-formhint-integration.php:83
+msgid "Show a note when the street, house number, postcode and city don’t fit together"
+msgstr ""
+
+#: includes/class-formhint-integration.php:84
+msgid "Suggestions are always on. A note never changes what the customer typed and never stops the order."
+msgstr ""
+
+#: includes/class-formhint-integration.php:88
+msgid "Checks"
+msgstr ""
+
+#: includes/class-formhint-integration.php:90
+msgid "Email addresses that can’t receive mail, and mistyped domains (gmial.com), with the fix one click away"
+msgstr ""
+
+#: includes/class-formhint-integration.php:95
+msgid "Also throwaway email addresses"
+msgstr ""
+
+#: includes/class-formhint-integration.php:100
+msgid "Phone numbers that the country’s numbering plan doesn’t have"
+msgstr ""
+
+#: includes/class-formhint-integration.php:105
+msgid "Names and company names that look like keyboard mash, a test or a placeholder"
+msgstr ""
+
+#: includes/class-formhint-integration.php:109
+msgid "Link"
+msgstr ""
+
+#: includes/class-formhint-integration.php:111
+msgid "End the suggestion list with a small link to formhint.com"
+msgstr ""
+
+#: includes/class-formhint-integration.php:112
+msgid "Off unless you turn it on. It helps other shops find the free service."
+msgstr ""
+
+#: includes/class-formhint-integration.php:130
+msgid "This is not a formhint API key: a key starts with pk_. The previous key was kept."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:259
+msgid "We couldn’t find this city."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:260
+msgid "We couldn’t find this street in this city."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:261
+msgid "We don’t know this house number on this street."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:262
+msgid "This postcode doesn’t match the address."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:263
+msgid "Check this email address."
+msgstr ""
+
+#. translators: {email} becomes the address most likely meant, as a button that puts it in. Keep {email} as it is.
+#: includes/class-formhint-plugin.php:265
+msgid "Did you mean {email}?"
+msgstr ""
+
+#: includes/class-formhint-plugin.php:267
+msgid "This looks like a throwaway email address. Order updates may not reach you."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:269
+msgid "Check this phone number."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:270
+msgid "Check this name."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:271
+msgid "Check the company name."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:287
+msgid "Settings"
+msgstr ""
+
+#: includes/class-formhint-plugin.php:314
+msgid "formhint shows no address suggestions until you add your free API key."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:316
+msgid "Add the key"
+msgstr ""
+
+#: includes/class-formhint-plugin.php:331
+msgid "formhint sends what a customer types into the address form to the formhint service, to suggest and check addresses. Suggested text:"
+msgstr ""
+
+#. translators: 1: link to formhint's privacy policy.
+#: includes/class-formhint-plugin.php:334
+#, php-format
+msgid "When you enter an address, email address, phone number or name in our checkout, what you type is sent to formhint (formhint.com) as you type, to suggest addresses and point out typing mistakes. formhint does not store it. See %1$s."
+msgstr ""
+
+#: includes/class-formhint-plugin.php:335
+msgid "formhint’s privacy policy"
+msgstr ""

@@ -1,0 +1,39 @@
+# Publishes a GitHub release to WordPress.org. The release's tag must be the plugin's version, as in the
+# Version header of formhint.php and the Stable tag of readme.txt (1.2.0, without a "v").
+name: Deploy to WordPress.org
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: wordpress.org
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check that the tag, the plugin header and the readme name one version
+        run: |
+          tag="${GITHUB_REF_NAME}"
+          header=$(sed -n 's/^ \* Version:[[:space:]]*//p' formhint.php)
+          constant=$(sed -n "s/^define( 'FORMHINT_VERSION', '\(.*\)' );/\1/p" formhint.php)
+          stable=$(sed -n 's/^Stable tag:[[:space:]]*//p' readme.txt)
+          echo "tag=$tag header=$header constant=$constant stable=$stable"
+          test "$tag" = "$header" && test "$tag" = "$constant" && test "$tag" = "$stable"
+
+      - id: deploy
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        with:
+          generate-zip: true
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: formhint
+
+      - name: Attach the zip to the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" "${{ steps.deploy.outputs.zip-path }}"
