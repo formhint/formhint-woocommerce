@@ -260,6 +260,12 @@ final class FormHint_Plugin {
 			'street'          => $warnings ? __( 'We couldn’t find this street in this city.', 'formhint' ) : '',
 			'number'          => $warnings ? __( 'We don’t know this house number on this street.', 'formhint' ) : '',
 			'zip'             => $warnings ? __( 'This postcode doesn’t match the address.', 'formhint' ) : '',
+			/* translators: {city} becomes the city most likely meant, as a button that puts it in. Keep {city} as it is. */
+			'cityTypo'        => $warnings ? __( 'Did you mean {city}?', 'formhint' ) : '',
+			/* translators: {street} becomes the street most likely meant, as a button that puts it in. Keep {street} as it is. */
+			'streetTypo'      => $warnings ? __( 'Did you mean {street}?', 'formhint' ) : '',
+			/* translators: {zip} becomes the address's postcode, as a button that puts it in. Keep {zip} as it is. */
+			'zipTypo'         => $warnings ? __( 'This postcode doesn’t match the address. Did you mean {zip}?', 'formhint' ) : '',
 			'email'           => __( 'Check this email address.', 'formhint' ),
 			/* translators: {email} becomes the address most likely meant, as a button that puts it in. Keep {email} as it is. */
 			'emailTypo'       => __( 'Did you mean {email}?', 'formhint' ),
@@ -268,6 +274,8 @@ final class FormHint_Plugin {
 				: '',
 			'phone'           => __( 'Check this phone number.', 'formhint' ),
 			'name'            => __( 'Check this name.', 'formhint' ),
+			/* translators: {name} becomes the name most likely meant, as a button that puts it in. Keep {name} as it is. */
+			'nameTypo'        => __( 'Did you mean {name}?', 'formhint' ),
 			'company'         => __( 'Check the company name.', 'formhint' ),
 		);
 	}

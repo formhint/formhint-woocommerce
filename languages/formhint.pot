@@ -1,4 +1,4 @@
-# Copyright (C) 2026 formhint
+# Copyright (C) 2027 formhint
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T19:49:01+00:00\n"
-"Project-Id-Version: formhint 1.0.0\n"
+"POT-Creation-Date: 2027-01-01T15:44:20+00:00\n"
+"Project-Id-Version: formhint 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/formhint\n"
 "X-Domain: formhint\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -29,7 +29,7 @@ msgstr ""
 
 #. Description of the plugin
 #: formhint.php:5
-msgid "Suggests streets, postcodes and towns as customers type their address at checkout and fills in the rest. Flags mistyped email addresses, phone numbers that can't exist and junk names. Works with the classic and the block checkout."
+msgid "Suggests streets, postcodes and towns as customers type their address at checkout and fills in the rest. Offers the fix for a mistyped address, email address or name, and flags phone numbers that can't exist and junk names. Works with the classic and the block checkout."
 msgstr ""
 
 #. Author URI of the plugin
@@ -68,7 +68,7 @@ msgid "Address"
 msgstr ""
 
 #: includes/class-formhint-integration.php:83
-msgid "Show a note when the street, house number, postcode and city don’t fit together"
+msgid "Show a note when the street, house number, postcode and city don’t fit together, with the fix for a typing slip one click away"
 msgstr ""
 
 #: includes/class-formhint-integration.php:84
@@ -80,7 +80,7 @@ msgid "Checks"
 msgstr ""
 
 #: includes/class-formhint-integration.php:90
-msgid "Email addresses that can’t receive mail, and mistyped domains (gmial.com), with the fix one click away"
+msgid "Suggestions for the email’s domain, addresses that can’t receive mail, and mistyped domains (gmial.com) with the fix one click away"
 msgstr ""
 
 #: includes/class-formhint-integration.php:95
@@ -92,7 +92,7 @@ msgid "Phone numbers that the country’s numbering plan doesn’t have"
 msgstr ""
 
 #: includes/class-formhint-integration.php:105
-msgid "Names and company names that look like keyboard mash, a test or a placeholder"
+msgid "Typing slips in names with the fix one click away, and names and company names that look like keyboard mash, a test or a placeholder"
 msgstr ""
 
 #: includes/class-formhint-integration.php:109
@@ -127,53 +127,73 @@ msgstr ""
 msgid "This postcode doesn’t match the address."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:263
+#. translators: {city} becomes the city most likely meant, as a button that puts it in. Keep {city} as it is.
+#: includes/class-formhint-plugin.php:264
+msgid "Did you mean {city}?"
+msgstr ""
+
+#. translators: {street} becomes the street most likely meant, as a button that puts it in. Keep {street} as it is.
+#: includes/class-formhint-plugin.php:266
+msgid "Did you mean {street}?"
+msgstr ""
+
+#. translators: {zip} becomes the address's postcode, as a button that puts it in. Keep {zip} as it is.
+#: includes/class-formhint-plugin.php:268
+msgid "This postcode doesn’t match the address. Did you mean {zip}?"
+msgstr ""
+
+#: includes/class-formhint-plugin.php:269
 msgid "Check this email address."
 msgstr ""
 
 #. translators: {email} becomes the address most likely meant, as a button that puts it in. Keep {email} as it is.
-#: includes/class-formhint-plugin.php:265
+#: includes/class-formhint-plugin.php:271
 msgid "Did you mean {email}?"
 msgstr ""
 
-#: includes/class-formhint-plugin.php:267
+#: includes/class-formhint-plugin.php:273
 msgid "This looks like a throwaway email address. Order updates may not reach you."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:269
+#: includes/class-formhint-plugin.php:275
 msgid "Check this phone number."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:270
+#: includes/class-formhint-plugin.php:276
 msgid "Check this name."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:271
+#. translators: {name} becomes the name most likely meant, as a button that puts it in. Keep {name} as it is.
+#: includes/class-formhint-plugin.php:278
+msgid "Did you mean {name}?"
+msgstr ""
+
+#: includes/class-formhint-plugin.php:279
 msgid "Check the company name."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:287
+#: includes/class-formhint-plugin.php:295
 msgid "Settings"
 msgstr ""
 
-#: includes/class-formhint-plugin.php:314
+#: includes/class-formhint-plugin.php:322
 msgid "formhint shows no address suggestions until you add your free API key."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:316
+#: includes/class-formhint-plugin.php:324
 msgid "Add the key"
 msgstr ""
 
-#: includes/class-formhint-plugin.php:331
+#: includes/class-formhint-plugin.php:339
 msgid "formhint sends what a customer types into the address form to the formhint service, to suggest and check addresses. Suggested text:"
 msgstr ""
 
 #. translators: 1: link to formhint's privacy policy.
-#: includes/class-formhint-plugin.php:334
+#: includes/class-formhint-plugin.php:342
 #, php-format
 msgid "When you enter an address, email address, phone number or name in our checkout, what you type is sent to formhint (formhint.com) as you type, to suggest addresses and point out typing mistakes. formhint does not store it. See %1$s."
 msgstr ""
 
-#: includes/class-formhint-plugin.php:335
+#: includes/class-formhint-plugin.php:343
 msgid "formhint’s privacy policy"
 msgstr ""

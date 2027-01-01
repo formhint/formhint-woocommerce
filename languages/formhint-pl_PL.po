@@ -1,0 +1,53 @@
+# Polish translation of the notes customers see. The settings page is in English.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: formhint\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Domain: formhint\n"
+
+msgid "We couldn’t find this city."
+msgstr "Nie znaleźliśmy tej miejscowości."
+
+msgid "We couldn’t find this street in this city."
+msgstr "Nie znaleźliśmy tej ulicy w tej miejscowości."
+
+msgid "We don’t know this house number on this street."
+msgstr "Nie znamy tego numeru domu na tej ulicy."
+
+msgid "This postcode doesn’t match the address."
+msgstr "Kod pocztowy nie pasuje do adresu."
+
+msgid "Did you mean {city}?"
+msgstr "Czy chodziło o {city}?"
+
+msgid "Did you mean {street}?"
+msgstr "Czy chodziło o {street}?"
+
+msgid "This postcode doesn’t match the address. Did you mean {zip}?"
+msgstr "Kod pocztowy nie pasuje do adresu. Czy chodziło o {zip}?"
+
+msgid "Check this email address."
+msgstr "Sprawdź adres e-mail."
+
+msgid "Did you mean {email}?"
+msgstr "Czy chodziło o {email}?"
+
+msgid "This looks like a throwaway email address. Order updates may not reach you."
+msgstr "To wygląda na tymczasowy adres e-mail. Informacje o zamówieniu mogą do niego nie dotrzeć."
+
+msgid "Check this phone number."
+msgstr "Sprawdź numer telefonu."
+
+msgid "Check this name."
+msgstr "Sprawdź imię i nazwisko."
+
+msgid "Did you mean {name}?"
+msgstr "Czy chodziło o {name}?"
+
+msgid "Check the company name."
+msgstr "Sprawdź nazwę firmy."

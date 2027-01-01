@@ -1,0 +1,53 @@
+# German translation of the notes customers see. The settings page is in English.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: formhint\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: formhint\n"
+
+msgid "We couldn’t find this city."
+msgstr "Diesen Ort haben wir nicht gefunden."
+
+msgid "We couldn’t find this street in this city."
+msgstr "Diese Straße haben wir in diesem Ort nicht gefunden."
+
+msgid "We don’t know this house number on this street."
+msgstr "Diese Hausnummer kennen wir in dieser Straße nicht."
+
+msgid "This postcode doesn’t match the address."
+msgstr "Die Postleitzahl passt nicht zur Adresse."
+
+msgid "Did you mean {city}?"
+msgstr "Meinten Sie {city}?"
+
+msgid "Did you mean {street}?"
+msgstr "Meinten Sie {street}?"
+
+msgid "This postcode doesn’t match the address. Did you mean {zip}?"
+msgstr "Die Postleitzahl passt nicht zur Adresse. Meinten Sie {zip}?"
+
+msgid "Check this email address."
+msgstr "Bitte prüfen Sie die E-Mail-Adresse."
+
+msgid "Did you mean {email}?"
+msgstr "Meinten Sie {email}?"
+
+msgid "This looks like a throwaway email address. Order updates may not reach you."
+msgstr "Das sieht nach einer Wegwerf-Adresse aus. Nachrichten zur Bestellung kommen dort womöglich nicht an."
+
+msgid "Check this phone number."
+msgstr "Bitte prüfen Sie die Telefonnummer."
+
+msgid "Check this name."
+msgstr "Bitte prüfen Sie den Namen."
+
+msgid "Did you mean {name}?"
+msgstr "Meinten Sie {name}?"
+
+msgid "Check the company name."
+msgstr "Bitte prüfen Sie den Firmennamen."

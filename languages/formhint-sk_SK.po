@@ -1,0 +1,53 @@
+# Slovak translation of the notes customers see. The settings page is in English.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: formhint\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Domain: formhint\n"
+
+msgid "We couldn’t find this city."
+msgstr "Túto obec sme nenašli."
+
+msgid "We couldn’t find this street in this city."
+msgstr "Túto ulicu sme v tejto obci nenašli."
+
+msgid "We don’t know this house number on this street."
+msgstr "Toto číslo domu na tejto ulici nepoznáme."
+
+msgid "This postcode doesn’t match the address."
+msgstr "PSČ nezodpovedá adrese."
+
+msgid "Did you mean {city}?"
+msgstr "Nemysleli ste {city}?"
+
+msgid "Did you mean {street}?"
+msgstr "Nemysleli ste {street}?"
+
+msgid "This postcode doesn’t match the address. Did you mean {zip}?"
+msgstr "PSČ nezodpovedá adrese. Nemysleli ste {zip}?"
+
+msgid "Check this email address."
+msgstr "Skontrolujte, prosím, e-mailovú adresu."
+
+msgid "Did you mean {email}?"
+msgstr "Nemysleli ste {email}?"
+
+msgid "This looks like a throwaway email address. Order updates may not reach you."
+msgstr "Vyzerá to na dočasnú e-mailovú adresu. Informácie o objednávke na ňu nemusia prísť."
+
+msgid "Check this phone number."
+msgstr "Skontrolujte, prosím, telefónne číslo."
+
+msgid "Check this name."
+msgstr "Skontrolujte, prosím, meno."
+
+msgid "Did you mean {name}?"
+msgstr "Nemysleli ste {name}?"
+
+msgid "Check the company name."
+msgstr "Skontrolujte, prosím, názov firmy."

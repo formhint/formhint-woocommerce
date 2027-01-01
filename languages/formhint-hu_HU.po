@@ -1,0 +1,53 @@
+# Hungarian translation of the notes customers see. The settings page is in English.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: formhint\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: formhint\n"
+
+msgid "We couldn’t find this city."
+msgstr "Ezt a települést nem találtuk."
+
+msgid "We couldn’t find this street in this city."
+msgstr "Ezt az utcát nem találtuk ezen a településen."
+
+msgid "We don’t know this house number on this street."
+msgstr "Ezt a házszámot nem ismerjük ebben az utcában."
+
+msgid "This postcode doesn’t match the address."
+msgstr "Az irányítószám nem illik a címhez."
+
+msgid "Did you mean {city}?"
+msgstr "Erre gondolt: {city}?"
+
+msgid "Did you mean {street}?"
+msgstr "Erre gondolt: {street}?"
+
+msgid "This postcode doesn’t match the address. Did you mean {zip}?"
+msgstr "Az irányítószám nem illik a címhez. Erre gondolt: {zip}?"
+
+msgid "Check this email address."
+msgstr "Kérjük, ellenőrizze az e-mail-címet."
+
+msgid "Did you mean {email}?"
+msgstr "Erre gondolt: {email}?"
+
+msgid "This looks like a throwaway email address. Order updates may not reach you."
+msgstr "Ez egy ideiglenes e-mail-címnek tűnik. A rendeléssel kapcsolatos értesítések nem biztos, hogy megérkeznek."
+
+msgid "Check this phone number."
+msgstr "Kérjük, ellenőrizze a telefonszámot."
+
+msgid "Check this name."
+msgstr "Kérjük, ellenőrizze a nevet."
+
+msgid "Did you mean {name}?"
+msgstr "Erre gondolt: {name}?"
+
+msgid "Check the company name."
+msgstr "Kérjük, ellenőrizze a cégnevet."

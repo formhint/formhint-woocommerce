@@ -4,11 +4,11 @@ Tags: address autocomplete, checkout, address validation, postcode lookup, email
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Address suggestions at checkout as customers type, plus notes for mistyped email domains, impossible phone numbers and junk names.
+Address suggestions at checkout as customers type, with one-click fixes for typing slips in the address, the email and the name.
 
 == Description ==
 
@@ -24,15 +24,16 @@ The plugin adds no fields and doesn't change your checkout's layout. It works wi
 * **Forgiving.** Missing accents, abbreviations (`St.`, `Nám.`) and word order don't matter.
 * **Follows the country.** The country picked in the form decides where streets are searched and how the address is written (house number first in the US, the UK, France and others).
 * **States and provinces.** Where WooCommerce shows a list of states, the right one is selected.
+* **Email domains.** Once the @ is typed, the email field offers gmail.com and the usual mailbox services of the country.
 
 = Checks that never block an order =
 
 When the customer leaves a field, formhint checks it and, if something looks wrong, shows a short note under it. What the customer typed is never changed, and the order can always be placed.
 
-* **Address:** the street, house number, postcode and city don't fit together.
+* **Address:** the street, house number, postcode and city don't fit together. A city or street with a typing slip, or a postcode that doesn't match, comes with the right one a click away.
 * **Email:** a mistyped domain (`gmial.com`, `gmail,con`), with the right one a click away. Also addresses whose domain can't receive mail, and optionally throwaway mailboxes.
 * **Phone:** a number that the country's numbering plan doesn't have.
-* **Names and company:** keyboard mash, test orders and placeholder names (`asdf`, `Test Test`, `John Doe`).
+* **Names and company:** a typing slip in a name, with the right one a click away (in ten European countries). Also keyboard mash, test orders and placeholder names (`asdf`, `Test Test`, `John Doe`).
 
 Every check can be turned off on the settings page.
 
@@ -59,9 +60,9 @@ This plugin connects to **formhint** (formhint.com), an address suggestion and f
 The plugin carries the formhint widget script itself and loads no code from elsewhere. Once you have saved an API key, the widget runs on the checkout page and on the address forms under My account. As the customer uses the form, the customer's browser sends the following to `https://api.formhint.com`, together with your shop's API key, and only for the checks turned on in the settings:
 
 * **While typing in the street, postcode or city field:** the text typed in those fields and the form's country, to find matching streets, towns and house numbers. When the customer picks an address or leaves the fields, the address is sent to check that its parts fit together.
-* **When the customer leaves the email field:** the email address. The service asks the DNS whether its domain can receive mail. The part before the @ is not sent anywhere else.
+* **When the customer leaves the email field:** the email address. The list of mailbox services under the field is made in the browser and sends nothing. The service asks the DNS whether its domain can receive mail. The part before the @ is not sent anywhere else.
 * **When the customer leaves the phone field:** the phone number and the form's country.
-* **When the customer leaves a name or company field:** the first name, last name and company.
+* **When the customer leaves a name or company field:** the first name, last name and company, and the form's country.
 
 Like any web request, these requests show the service the customer's IP address and browser. formhint uses the data only to answer the request. It doesn't store it or write it to a log, and it uses no analytics or tracking. Cloudflare carries the traffic to the service. Your shop's server sends nothing to formhint.
 
@@ -106,11 +107,11 @@ Add its selector with the `formhint_woocommerce_forms` filter, for example:
 
 = Can I change the notes' wording? =
 
-The notes are translatable like any other text of the plugin, so a translation plugin can change them. Each note can also be turned off on the settings page.
+The notes are translatable like any other text of the plugin, so a translation plugin can change them. Czech, French, German, Hungarian, Polish, Romanian, Slovak and Spanish come with the plugin and need WordPress 6.8 or later. Each note can also be turned off on the settings page.
 
 = Will it slow down my checkout? =
 
-The plugin's scripts load from your own site with `defer`, only on the checkout and the account address pages. The widget is about 25 kB compressed. It doesn't hold up the page, and the checkout works as before while it loads.
+The plugin's scripts load from your own site with `defer`, only on the checkout and the account address pages. The widget is about 27 kB compressed. It doesn't hold up the page, and the checkout works as before while it loads.
 
 = Does it add a link to my shop? =
 
@@ -131,6 +132,13 @@ Yes. Point the widget's requests at it with the `formhint_api_origin` filter. A 
 3. The settings page.
 
 == Changelog ==
+
+= 1.1.0 =
+* The note under a city or a street with a typing slip, and under a postcode that doesn't match, offers the right one as a button.
+* The same for typing slips in first and last names, in ten European countries. It is part of the "Names" check and takes one more call to the API.
+* Once the @ is typed, the email field offers gmail.com and the usual mailbox services of the country. It is part of the email check.
+* The notes customers see come in Czech, French, German, Hungarian, Polish, Romanian, Slovak and Spanish (WordPress 6.8 or later).
+* Tested with WooCommerce 11.4.
 
 = 1.0.0 =
 * First release: address suggestions and field checks for the classic checkout, the block checkout and My account.

@@ -80,14 +80,14 @@ class FormHint_Integration extends WC_Integration {
 			'address_warnings' => array(
 				'title'       => __( 'Address', 'formhint' ),
 				'type'        => 'checkbox',
-				'label'       => __( 'Show a note when the street, house number, postcode and city don’t fit together', 'formhint' ),
+				'label'       => __( 'Show a note when the street, house number, postcode and city don’t fit together, with the fix for a typing slip one click away', 'formhint' ),
 				'description' => __( 'Suggestions are always on. A note never changes what the customer typed and never stops the order.', 'formhint' ),
 				'default'     => $defaults['address_warnings'],
 			),
 			'check_email'      => array(
 				'title'   => __( 'Checks', 'formhint' ),
 				'type'    => 'checkbox',
-				'label'   => __( 'Email addresses that can’t receive mail, and mistyped domains (gmial.com), with the fix one click away', 'formhint' ),
+				'label'   => __( 'Suggestions for the email’s domain, addresses that can’t receive mail, and mistyped domains (gmial.com) with the fix one click away', 'formhint' ),
 				'default' => $defaults['check_email'],
 			),
 			'check_disposable' => array(
@@ -102,7 +102,7 @@ class FormHint_Integration extends WC_Integration {
 			),
 			'check_names'      => array(
 				'type'    => 'checkbox',
-				'label'   => __( 'Names and company names that look like keyboard mash, a test or a placeholder', 'formhint' ),
+				'label'   => __( 'Typing slips in names with the fix one click away, and names and company names that look like keyboard mash, a test or a placeholder', 'formhint' ),
 				'default' => $defaults['check_names'],
 			),
 			'credit'           => array(

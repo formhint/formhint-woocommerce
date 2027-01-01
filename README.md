@@ -2,7 +2,7 @@
 
 Address autocomplete and checkout checks for WooCommerce, powered by [formhint](https://formhint.com/).
 
-As customers type their street, formhint suggests matching streets with their postcode and town. A pick fills the postcode, the city and the state. When a customer leaves a field, a short note points out a mistyped email domain (with the fix one click away), a phone number the country doesn't have, or a name that looks like keyboard mash. Notes never change what the customer typed and never block an order.
+As customers type their street, formhint suggests matching streets with their postcode and town. A pick fills the postcode, the city and the state. Once the email's @ is typed, the usual mailbox services are offered. When a customer leaves a field, a short note points out a mistyped city, street, postcode, email domain or name, with the fix one click away, and a phone number the country doesn't have or a name that looks like keyboard mash. Notes never change what the customer typed and never block an order.
 
 It works with the **block checkout**, the **classic checkout** and the address forms under **My account**, and adds no fields of its own.
 
@@ -99,11 +99,15 @@ WordPress.org makes the plugin's slug from `Plugin Name` in `formhint.php`, and 
 
 `Contributors` in `readme.txt` lists WordPress.org usernames: the account that submits the plugin must be one of them.
 
+## Translations
+
+`languages/formhint-*.po` translate the notes customers see; the settings page is in English. WordPress 6.8 or later reads them from the plugin, and a language pack from [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/formhint/) goes before them.
+
 ## Releasing
 
 1. Run `scripts/vendor-widget.sh` if the widget changed since the last release.
 2. Set the new version in the `Version` header and `FORMHINT_VERSION` in `formhint.php`, and in `Stable tag` in `readme.txt`. Add a changelog entry to `readme.txt`.
-3. Regenerate the translation template: `wp i18n make-pot . languages/formhint.pot`.
+3. Regenerate the translation template: `wp i18n make-pot . languages/formhint.pot`. When a note's text changed, change it in `languages/formhint-*.po` too and run `wp i18n make-mo languages`.
 4. Publish a GitHub release whose tag is the version, such as `1.0.1`. The deploy workflow checks that the three versions match, commits the plugin to WordPress.org's SVN and attaches the zip to the release.
 
 The workflows need the secrets `SVN_USERNAME` and `SVN_PASSWORD` (a WordPress.org account with commit access to the plugin) in the `wordpress.org` environment. A push to `readme.txt` or `.wordpress-org/` updates the directory page without a release.
